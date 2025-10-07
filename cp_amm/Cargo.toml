@@ -1,0 +1,14 @@
+[package]
+name = "cp_amm"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Meteora DAMM v2 CPI interface (local stub crate)"
+
+[lib]
+name = "cp_amm"
+crate-type = ["lib"]
+
+[dependencies]
+anchor-lang = "0.29"
+anchor-spl = { version = "0.29", features = ["token", "associated_token"] }

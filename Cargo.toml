@@ -1,0 +1,28 @@
+[package]
+name = "star_honorary_fee_position"
+version = "0.1.0"
+edition = "2021"
+authors = ["Star Protocol Contributors"]
+license = "Apache-2.0"
+description = "Honorary DAMM v2 Fee Position module for Star, Anchor-compatible"
+
+[lib]
+name = "star_honorary_fee_position"
+crate-type = ["cdylib", "lib"]
+
+[features]
+no-entrypoint = []
+default = []
+
+[dependencies]
+anchor-lang = "0.29"
+anchor-spl = { version = "0.29", features = ["token", "associated_token"] }
+cp_amm = { path = "cp_amm" }
+
+[dev-dependencies]
+solana-program = "1.18"
+solana-program-test = "1.18"
+spl-token = "4"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+assert_matches = "1"
+thiserror = "1"

@@ -1,0 +1,12 @@
+[programs.localnet]
+star_honorary_fee_position = "Fg6PaFpoGXkYsidMpWxqSWYJjyaoX7xgwKW4JogewVYb"
+
+[registry]
+url = "https://anchor.projectserum.com"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "cargo test"
